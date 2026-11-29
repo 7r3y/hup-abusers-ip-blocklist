@@ -175,6 +175,11 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "162.240.57.158",
+    "comment": "HUP WordPress scanner - 15 URLs - wp-login, xmlrpc probing",
+    "created_on": "2026-11-29T07:38:07Z"
+  },
+  {
     "ip": "162.243.19.19",
     "comment": "HUP vuln URL probes: 8 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
@@ -220,9 +225,19 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "176.65.132.60",
+    "comment": "HUP webshell scanner - 11 URLs - PHP cache.php backdoor probing",
+    "created_on": "2026-11-29T07:38:07Z"
+  },
+  {
     "ip": "18.216.126.56",
     "comment": "HUP vulnerability scan (146 probe hits)",
     "created_on": "2026-11-20T08:03:23Z"
+  },
+  {
+    "ip": "182.93.93.93",
+    "comment": "HUP WordPress scanner - 15 URLs - wp-login, xmlrpc probing",
+    "created_on": "2026-11-29T07:38:07Z"
   },
   {
     "ip": "185.177.72.17",
@@ -248,6 +263,11 @@
     "ip": "185.179.216.245",
     "comment": "HUP vuln URL probes: 30 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
+  },
+  {
+    "ip": "185.199.223.70",
+    "comment": "HUP WordPress scanner - 29 URLs - wp-login, xmlrpc probing",
+    "created_on": "2026-11-29T07:38:07Z"
   },
   {
     "ip": "185.93.89.167",
@@ -308,6 +328,11 @@
     "ip": "20.121.116.167",
     "comment": "Automated vulnerability scanning - .env files, profiler endpoints and SQL injection probes",
     "created_on": "2026-11-22T07:03:17Z"
+  },
+  {
+    "ip": "20.5.85.219",
+    "comment": "HUP webshell scanner - 17 URLs - PHP backdoor probing",
+    "created_on": "2026-11-29T07:38:07Z"
   },
   {
     "ip": "20.98.30.127",
@@ -383,6 +408,11 @@
     "ip": "217.155.208.210",
     "comment": "Automated WordPress reconnaissance - 21 distinct URLs targeting XML-RPC, login endpoints and user enumeration",
     "created_on": "2026-11-21T07:19:07Z"
+  },
+  {
+    "ip": "217.172.126.251",
+    "comment": "HUP WordPress scanner - 15 URLs - wp-login, xmlrpc probing",
+    "created_on": "2026-11-29T07:38:07Z"
   },
   {
     "ip": "217.60.102.51",
@@ -473,6 +503,11 @@
     "ip": "2a03:b0c0:2:f0:0:2:4634:9001",
     "comment": "HUP vuln URL probes: 26 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
+  },
+  {
+    "ip": "2a0f:ca80:b00b:52b2::5",
+    "comment": "HUP vulnerability scanner - 11 URLs - .env, .git probing",
+    "created_on": "2026-11-29T07:38:07Z"
   },
   {
     "ip": "3.250.192.142",
@@ -570,6 +605,11 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "34.165.247.176",
+    "comment": "HUP vulnerability scanner - 241 URLs - .env, .git probing",
+    "created_on": "2026-11-29T07:38:07Z"
+  },
+  {
     "ip": "34.17.109.156",
     "comment": "HUP vulnerability scan",
     "created_on": "2026-11-20T07:54:33Z"
@@ -603,6 +643,11 @@
     "ip": "34.18.188.191",
     "comment": "HUP vulnerability scan",
     "created_on": "2026-11-20T07:54:33Z"
+  },
+  {
+    "ip": "34.18.39.247",
+    "comment": "HUP vulnerability scanner - 242 URLs - .env, .git probing",
+    "created_on": "2026-11-29T07:38:07Z"
   },
   {
     "ip": "34.181.191.129",
@@ -945,6 +990,11 @@
     "created_on": "2026-11-20T07:54:33Z"
   },
   {
+    "ip": "35.203.57.244",
+    "comment": "HUP vulnerability scanner - 242 URLs - .env, .git probing",
+    "created_on": "2026-11-29T07:38:07Z"
+  },
+  {
     "ip": "35.203.96.238",
     "comment": "HUP vulnerability scan",
     "created_on": "2026-11-20T07:54:33Z"
@@ -1043,6 +1093,11 @@
     "ip": "35.247.222.249",
     "comment": "HUP vuln URL probes: 25 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
+  },
+  {
+    "ip": "45.10.151.253",
+    "comment": "HUP WordPress scanner - 15 URLs - wp-login, xmlrpc probing",
+    "created_on": "2026-11-29T07:38:07Z"
   },
   {
     "ip": "45.115.26.203",
@@ -1203,6 +1258,11 @@
     "ip": "93.123.109.164",
     "comment": "HUP vuln URL probes: 21 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
+  },
+  {
+    "ip": "93.152.220.197",
+    "comment": "HUP vulnerability scanner - 50 URLs - .env, .git, AWS credentials",
+    "created_on": "2026-11-29T07:38:07Z"
   },
   {
     "ip": "93.152.221.59",
