@@ -5,6 +5,11 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "103.153.182.53",
+    "comment": "HUP vulnerability scanner - 28 URLs - .env credential probing",
+    "created_on": "2026-12-01T08:14:35Z"
+  },
+  {
     "ip": "103.59.160.18",
     "comment": "Automated WordPress reconnaissance - 39 distinct URLs targeting wp-admin, wp-content and wp-includes",
     "created_on": "2026-11-21T07:19:07Z"
@@ -220,6 +225,11 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "172.204.88.207",
+    "comment": "HUP webshell scanner - 17 URLs - WordPress PHP backdoor probing",
+    "created_on": "2026-12-01T08:14:35Z"
+  },
+  {
     "ip": "176.65.132.6",
     "comment": "HUP vuln URL probes: 35 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
@@ -250,6 +260,11 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "185.177.72.29",
+    "comment": "HUP vulnerability scanner - 20 URLs - .env, .git, phpinfo probing",
+    "created_on": "2026-12-01T08:14:35Z"
+  },
+  {
     "ip": "185.177.72.49",
     "comment": "HUP vuln URL probes: 28 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
@@ -258,6 +273,11 @@
     "ip": "185.177.72.69",
     "comment": "HUP vuln URL probes: 32 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
+  },
+  {
+    "ip": "185.177.72.9",
+    "comment": "HUP vulnerability scanner - 20 URLs - .env, .git, phpinfo probing",
+    "created_on": "2026-12-01T08:14:35Z"
   },
   {
     "ip": "185.179.216.245",
@@ -333,6 +353,11 @@
     "ip": "20.5.85.219",
     "comment": "HUP webshell scanner - 17 URLs - PHP backdoor probing",
     "created_on": "2026-11-29T07:38:07Z"
+  },
+  {
+    "ip": "20.55.100.9",
+    "comment": "HUP vulnerability scanner - 36 URLs - .env credential probing",
+    "created_on": "2026-12-01T08:14:35Z"
   },
   {
     "ip": "20.98.30.127",
@@ -475,6 +500,11 @@
     "created_on": "2026-11-25T07:47:44Z"
   },
   {
+    "ip": "2804:431:8cf2:f300:9f6d:2caa:296a:bd32",
+    "comment": "HUP vulnerability scanner - 28 URLs - .env credential probing",
+    "created_on": "2026-12-01T08:14:35Z"
+  },
+  {
     "ip": "2a01:e0a:dd0:6ba0:a4c7:dcf7:8d8b:cb12",
     "comment": "HUP vuln URL probes: 11 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
@@ -568,6 +598,11 @@
     "ip": "34.151.203.118",
     "comment": "HUP vulnerability scan (184 probe hits)",
     "created_on": "2026-11-20T08:03:23Z"
+  },
+  {
+    "ip": "34.156.119.250",
+    "comment": "HUP vulnerability scanner - 21 URLs - CGI, .git, GitHub workflow probing",
+    "created_on": "2026-12-01T08:14:35Z"
   },
   {
     "ip": "34.156.121.5",
@@ -840,6 +875,11 @@
     "created_on": "2026-11-20T08:03:23Z"
   },
   {
+    "ip": "34.77.83.204",
+    "comment": "HUP vulnerability scanner - 21 URLs - CGI, .git, GitHub workflow probing",
+    "created_on": "2026-12-01T08:14:35Z"
+  },
+  {
     "ip": "34.78.148.69",
     "comment": "HUP vulnerability scan (122 probe hits)",
     "created_on": "2026-11-20T08:03:23Z"
@@ -1095,6 +1135,11 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "38.60.176.68",
+    "comment": "HUP webshell scanner - 40 URLs - WordPress PHP backdoor probing",
+    "created_on": "2026-12-01T08:14:35Z"
+  },
+  {
     "ip": "45.10.151.253",
     "comment": "HUP WordPress scanner - 15 URLs - wp-login, xmlrpc probing",
     "created_on": "2026-11-29T07:38:07Z"
@@ -1218,6 +1263,11 @@
     "ip": "76.71.171.67",
     "comment": "HUP vuln URL probes: 14 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
+  },
+  {
+    "ip": "78.142.18.40",
+    "comment": "HUP WordPress scanner - 9 URLs - wp-login probing",
+    "created_on": "2026-12-01T08:14:35Z"
   },
   {
     "ip": "8.229.183.127",
