@@ -1,5 +1,10 @@
 [
   {
+    "ip": "102.220.162.137",
+    "comment": "Vulnerability scanner - sensitive file probing",
+    "created_on": "2026-12-07T09:37:48Z"
+  },
+  {
     "ip": "103.102.246.203",
     "comment": "HUP vuln URL probes: 18 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
@@ -20,9 +25,19 @@
     "created_on": "2026-11-20T08:03:23Z"
   },
   {
+    "ip": "104.155.93.26",
+    "comment": "Vulnerability scanner - credentials and private keys",
+    "created_on": "2026-12-07T09:37:48Z"
+  },
+  {
     "ip": "104.199.167.131",
     "comment": "HUP vulnerability scan (103 probe hits)",
     "created_on": "2026-11-20T08:03:23Z"
+  },
+  {
+    "ip": "104.234.19.144",
+    "comment": "Vulnerability scanner - WordPress webshell discovery",
+    "created_on": "2026-12-07T09:37:48Z"
   },
   {
     "ip": "104.243.45.131",
@@ -195,6 +210,11 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "163.52.135.194",
+    "comment": "Vulnerability scanner - credentials and private keys",
+    "created_on": "2026-12-07T09:37:48Z"
+  },
+  {
     "ip": "164.90.198.213",
     "comment": "HUP vuln URL probes: 40 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
@@ -243,6 +263,11 @@
     "ip": "176.65.132.60",
     "comment": "HUP webshell scanner - 11 URLs - PHP cache.php backdoor probing",
     "created_on": "2026-11-29T07:38:07Z"
+  },
+  {
+    "ip": "176.65.144.38",
+    "comment": "Vulnerability scanner - credential discovery",
+    "created_on": "2026-12-07T09:37:48Z"
   },
   {
     "ip": "18.216.126.56",
@@ -310,6 +335,11 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "193.36.224.169",
+    "comment": "Vulnerability scanner - WordPress and PHPUnit probing",
+    "created_on": "2026-12-07T09:37:48Z"
+  },
+  {
     "ip": "193.47.62.32",
     "comment": "HUP vulnerability scan 2026-10",
     "created_on": "2026-11-20T07:54:33Z"
@@ -318,6 +348,11 @@
     "ip": "194.180.49.41",
     "comment": "HUP vuln URL probes: 8 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
+  },
+  {
+    "ip": "194.76.27.179",
+    "comment": "Vulnerability scanner - WordPress XML-RPC and user enumeration",
+    "created_on": "2026-12-07T09:37:48Z"
   },
   {
     "ip": "195.178.110.102",
@@ -390,6 +425,11 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "2001:8d8:5ff:5f:82:165:83:142",
+    "comment": "Vulnerability scanner - WordPress XML-RPC and user enumeration",
+    "created_on": "2026-12-07T09:37:48Z"
+  },
+  {
     "ip": "201.79.49.69",
     "comment": "HUP vuln URL probes: 7 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
@@ -428,6 +468,11 @@
     "ip": "213.139.213.36",
     "comment": "HUP vuln URL probes: 11 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
+  },
+  {
+    "ip": "213.165.80.108",
+    "comment": "Vulnerability scanner - WordPress XML-RPC and user enumeration",
+    "created_on": "2026-12-07T09:37:48Z"
   },
   {
     "ip": "213.209.159.133",
@@ -518,6 +563,11 @@
     "ip": "2804:431:8cf2:f300:9f6d:2caa:296a:bd32",
     "comment": "HUP vulnerability scanner - 28 URLs - .env credential probing",
     "created_on": "2026-12-01T08:14:35Z"
+  },
+  {
+    "ip": "2a01:239:3c3:3700::1",
+    "comment": "Vulnerability scanner - WordPress XML-RPC and user enumeration",
+    "created_on": "2026-12-07T09:37:48Z"
   },
   {
     "ip": "2a01:4f8:c014:3185::1",
@@ -715,6 +765,11 @@
     "created_on": "2026-11-29T07:38:07Z"
   },
   {
+    "ip": "34.18.83.184",
+    "comment": "Vulnerability scanner - credential discovery",
+    "created_on": "2026-12-07T09:37:48Z"
+  },
+  {
     "ip": "34.181.191.129",
     "comment": "Automated vulnerability scanning - 234 distinct probe URLs targeting credentials, .env files, Git configuration and PHP profiler endpoints",
     "created_on": "2026-11-23T06:27:13Z"
@@ -728,6 +783,16 @@
     "ip": "34.185.183.105",
     "comment": "HUP vuln URL probes: 22 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
+  },
+  {
+    "ip": "34.186.146.238",
+    "comment": "Vulnerability scanner - credential discovery",
+    "created_on": "2026-12-07T09:37:48Z"
+  },
+  {
+    "ip": "34.186.215.19",
+    "comment": "Vulnerability scanner - credential discovery",
+    "created_on": "2026-12-07T09:37:48Z"
   },
   {
     "ip": "34.187.158.96",
@@ -1090,6 +1155,21 @@
     "created_on": "2026-11-20T07:54:33Z"
   },
   {
+    "ip": "35.220.221.216",
+    "comment": "Vulnerability scanner - credential discovery",
+    "created_on": "2026-12-07T09:37:48Z"
+  },
+  {
+    "ip": "35.220.228.148",
+    "comment": "Vulnerability scanner - credential discovery",
+    "created_on": "2026-12-07T09:37:48Z"
+  },
+  {
+    "ip": "35.220.251.115",
+    "comment": "Vulnerability scanner - credential discovery",
+    "created_on": "2026-12-07T09:37:48Z"
+  },
+  {
     "ip": "35.223.152.215",
     "comment": "HUP vulnerability scan",
     "created_on": "2026-11-20T07:54:33Z"
@@ -1245,9 +1325,24 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "45.86.203.114",
+    "comment": "Vulnerability scanner - WordPress webshell discovery",
+    "created_on": "2026-12-07T09:37:48Z"
+  },
+  {
+    "ip": "45.86.203.117",
+    "comment": "Vulnerability scanner - WordPress and PHPUnit probing",
+    "created_on": "2026-12-07T09:37:48Z"
+  },
+  {
     "ip": "45.92.111.202",
     "comment": "HUP vuln URL probes: 6 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
+  },
+  {
+    "ip": "54.167.92.202",
+    "comment": "Vulnerability scanner - credential discovery",
+    "created_on": "2026-12-07T09:37:48Z"
   },
   {
     "ip": "57.156.70.26",
@@ -1333,6 +1428,11 @@
     "ip": "85.155.15.20",
     "comment": "HUP vuln URL probes: 20 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
+  },
+  {
+    "ip": "85.214.145.111",
+    "comment": "Vulnerability scanner - WordPress XML-RPC and user enumeration",
+    "created_on": "2026-12-07T09:37:48Z"
   },
   {
     "ip": "89.125.234.234",
