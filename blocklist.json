@@ -25,6 +25,11 @@
     "created_on": "2026-11-21T07:19:07Z"
   },
   {
+    "ip": "103.59.161.222",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "104.154.232.210",
     "comment": "HUP vulnerability scan (114 probe hits)",
     "created_on": "2026-11-20T08:03:23Z"
@@ -55,6 +60,16 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "13.184.118.53",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
+    "ip": "130.131.232.106",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "136.107.209.110",
     "comment": "HUP vulnerability scan (78 probe hits)",
     "created_on": "2026-11-20T08:03:23Z"
@@ -68,6 +83,16 @@
     "ip": "136.116.79.131",
     "comment": "HUP vulnerability scan (146 probe hits)",
     "created_on": "2026-11-20T08:03:23Z"
+  },
+  {
+    "ip": "136.119.162.15",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
+    "ip": "136.64.11.151",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
   },
   {
     "ip": "136.64.140.209",
@@ -113,6 +138,11 @@
     "ip": "137.184.48.9",
     "comment": "HUP vulnerability scan",
     "created_on": "2026-11-20T07:54:33Z"
+  },
+  {
+    "ip": "138.226.246.235",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
   },
   {
     "ip": "139.64.165.169",
@@ -173,6 +203,11 @@
     "ip": "149.18.67.232",
     "comment": "HUP vuln URL probes: 11 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
+  },
+  {
+    "ip": "154.54.102.100",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
   },
   {
     "ip": "159.223.102.233",
@@ -280,6 +315,16 @@
     "created_on": "2026-12-07T09:37:48Z"
   },
   {
+    "ip": "178.83.121.114",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
+    "ip": "179.61.172.49",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "18.216.126.56",
     "comment": "HUP vulnerability scan (146 probe hits)",
     "created_on": "2026-11-20T08:03:23Z"
@@ -293,6 +338,11 @@
     "ip": "185.177.229.251",
     "comment": "Vulnerability scanner - Git and SVN repository discovery",
     "created_on": "2026-12-11T13:40:45Z"
+  },
+  {
+    "ip": "185.177.72.100",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
   },
   {
     "ip": "185.177.72.13",
@@ -325,9 +375,19 @@
     "created_on": "2026-12-11T13:40:45Z"
   },
   {
+    "ip": "185.177.72.68",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "185.177.72.69",
     "comment": "HUP vuln URL probes: 32 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
+  },
+  {
+    "ip": "185.177.72.70",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
   },
   {
     "ip": "185.177.72.9",
@@ -355,6 +415,21 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "188.191.144.246",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
+    "ip": "188.210.222.22",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
+    "ip": "191.45.8.41",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "192.253.248.121",
     "comment": "HUP vuln URL probes: 6 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
@@ -365,6 +440,16 @@
     "created_on": "2026-12-07T09:37:48Z"
   },
   {
+    "ip": "193.47.62.120",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
+    "ip": "193.47.62.29",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "193.47.62.32",
     "comment": "HUP vulnerability scan 2026-10",
     "created_on": "2026-11-20T07:54:33Z"
@@ -373,6 +458,11 @@
     "ip": "194.180.49.41",
     "comment": "HUP vuln URL probes: 8 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
+  },
+  {
+    "ip": "194.5.49.135",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
   },
   {
     "ip": "194.76.27.179",
@@ -408,6 +498,11 @@
     "ip": "195.178.110.75",
     "comment": "HUP vulnerability scan",
     "created_on": "2026-11-20T07:54:33Z"
+  },
+  {
+    "ip": "196.11.177.134",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
   },
   {
     "ip": "196.251.69.61",
@@ -555,6 +650,16 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "2602:ff16:1:0:1:175:0:1",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
+    "ip": "2604:2dc0:200:12cc::",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "2604:a880:0:202a:0:1:758b:1000",
     "comment": "HUP vuln URL probes: 16 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
@@ -635,14 +740,29 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "2a05:4140:3::2bcf",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "2a0f:ca80:b00b:52b2::5",
     "comment": "HUP vulnerability scanner - 11 URLs - .env, .git probing",
     "created_on": "2026-11-29T07:38:07Z"
   },
   {
+    "ip": "2a0f:ca80:b00b:a6a5::5",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "3.250.192.142",
     "comment": "HUP vulnerability scan (135 probe hits)",
     "created_on": "2026-11-24T09:08:32Z"
+  },
+  {
+    "ip": "31.207.38.246",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
   },
   {
     "ip": "31.56.195.46",
@@ -743,6 +863,11 @@
     "ip": "34.156.64.247",
     "comment": "HUP vulnerability scan (122 probe hits)",
     "created_on": "2026-11-20T08:03:23Z"
+  },
+  {
+    "ip": "34.158.81.25",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
   },
   {
     "ip": "34.159.119.28",
@@ -910,6 +1035,11 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "34.46.3.115",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "34.47.33.47",
     "comment": "HUP vulnerability scan (138 probe hits)",
     "created_on": "2026-11-20T08:03:23Z"
@@ -978,6 +1108,11 @@
     "ip": "34.7.151.136",
     "comment": "HUP vulnerability scan (159 probe hits)",
     "created_on": "2026-11-20T08:03:23Z"
+  },
+  {
+    "ip": "34.7.215.244",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
   },
   {
     "ip": "34.74.93.229",
@@ -1185,6 +1320,11 @@
     "created_on": "2026-11-29T07:38:07Z"
   },
   {
+    "ip": "35.203.76.127",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "35.203.96.238",
     "comment": "HUP vulnerability scan",
     "created_on": "2026-11-20T07:54:33Z"
@@ -1195,6 +1335,11 @@
     "created_on": "2026-11-20T08:03:23Z"
   },
   {
+    "ip": "35.205.44.1",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "35.205.88.64",
     "comment": "HUP vuln URL probes: 61 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
@@ -1203,6 +1348,11 @@
     "ip": "35.220.129.12",
     "comment": "HUP vulnerability scan",
     "created_on": "2026-11-20T07:54:33Z"
+  },
+  {
+    "ip": "35.220.159.229",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
   },
   {
     "ip": "35.220.205.43",
@@ -1360,6 +1510,11 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "45.138.12.35",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "45.138.12.58",
     "comment": "HUP vulnerability scan (106 probe hits)",
     "created_on": "2026-11-20T08:03:23Z"
@@ -1373,6 +1528,11 @@
     "ip": "45.139.104.192",
     "comment": "HUP vuln URL probes: 11 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
+  },
+  {
+    "ip": "45.148.10.122",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
   },
   {
     "ip": "45.148.10.21",
@@ -1395,9 +1555,19 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "45.156.87.91",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "45.43.27.22",
     "comment": "HUP vuln URL probes: 13 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
+  },
+  {
+    "ip": "45.80.158.34",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
   },
   {
     "ip": "45.86.203.114",
@@ -1433,6 +1603,11 @@
     "ip": "64.23.179.88",
     "comment": "HUP vuln URL probes: 7 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
+  },
+  {
+    "ip": "66.51.103.203",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
   },
   {
     "ip": "67.205.175.129",
@@ -1500,6 +1675,36 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "80.173.71.209",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
+    "ip": "80.173.71.210",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
+    "ip": "80.173.71.211",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
+    "ip": "80.173.71.215",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
+    "ip": "80.173.71.217",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
+    "ip": "80.94.92.175",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "80.94.93.224",
     "comment": "Vulnerability scanner - PHP webshell discovery",
     "created_on": "2026-12-11T13:40:45Z"
@@ -1520,6 +1725,11 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "85.193.68.190",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "85.193.68.191",
     "comment": "Vulnerability scanner - PHPUnit exploitation probing",
     "created_on": "2026-12-11T13:40:45Z"
@@ -1535,14 +1745,49 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "91.199.118.57",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
+    "ip": "91.219.214.135",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "91.90.82.31",
     "comment": "HUP vuln URL probes: 50 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "91.92.43.175",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "91.92.47.140",
     "comment": "Vulnerability scanner - sensitive file probing",
     "created_on": "2026-12-08T10:58:32Z"
+  },
+  {
+    "ip": "91.92.47.40",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
+    "ip": "91.92.47.41",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
+    "ip": "91.92.47.42",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
+    "ip": "91.92.47.43",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
   },
   {
     "ip": "91.92.47.53",
@@ -1565,6 +1810,11 @@
     "created_on": "2026-12-11T13:40:45Z"
   },
   {
+    "ip": "92.118.39.183",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "92.118.39.92",
     "comment": "HUP vuln URL probes: 8 distinct paths",
     "created_on": "2026-11-20T08:44:34Z"
@@ -1575,9 +1825,19 @@
     "created_on": "2026-11-20T08:44:34Z"
   },
   {
+    "ip": "93.123.109.165",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
+  },
+  {
     "ip": "93.152.220.197",
     "comment": "HUP vulnerability scanner - 50 URLs - .env, .git, AWS credentials",
     "created_on": "2026-11-29T07:38:07Z"
+  },
+  {
+    "ip": "93.152.221.142",
+    "comment": "Vulnerability scanner - suspicious endpoint probing",
+    "created_on": "2026-12-20T09:49:22Z"
   },
   {
     "ip": "93.152.221.59",
